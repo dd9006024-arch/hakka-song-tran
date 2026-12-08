@@ -1,0 +1,14 @@
+[
+ {"syllable":"ngai","meaning":"我","tone":"陰平","contour":"ˊ","value":"24","ipa":"ŋai̯","zhuyin":"ㄫㄞˊ","common":"ngai","phaak":"ngài","simple":"ngai"},
+ {"syllable":"he","meaning":"蝦／下","tone":"陰平","contour":"ˊ","value":"24","ipa":"hɛ","zhuyin":"ㄏㄝˊ","common":"he","phaak":"hè","simple":"he"},
+ {"syllable":"sang","meaning":"生","tone":"陰平","contour":"ˊ","value":"24","ipa":"saŋ","zhuyin":"ㄙㄤˊ","common":"sang","phaak":"sâng","simple":"sang"},
+ {"syllable":"vui","meaning":"水","tone":"上聲","contour":"ˋ","value":"31","ipa":"vui̯","zhuyin":"ㄨㄧˋ","common":"vui","phaak":"vúi","simple":"vui"},
+ {"syllable":"ngin","meaning":"人","tone":"陽平","contour":"ˇ","value":"11","ipa":"ŋin","zhuyin":"ㄫㄧㄣˇ","common":"ngin","phaak":"ngìn","simple":"ngin"},
+ {"syllable":"bun","meaning":"本","tone":"上聲","contour":"ˋ","value":"31","ipa":"pun","zhuyin":"ㄅㄨㄣˋ","common":"bun","phaak":"pún","simple":"bun"},
+ {"syllable":"sii","meaning":"四","tone":"去聲","contour":"ˊ","value":"55","ipa":"sɪ","zhuyin":"ㄙˊ","common":"sii","phaak":"sṳ","simple":"sii"},
+ {"syllable":"mang","meaning":"夢","tone":"去聲","contour":"ˋ","value":"31","ipa":"maŋ","zhuyin":"ㄇㄤˋ","common":"mang","phaak":"mông","simple":"mang"},
+ {"syllable":"bbang","meaning":"放（詔安）","tone":"陰去","contour":"ˋ","value":"31","ipa":"paŋ","zhuyin":"ㄅㄤˋ","common":"bang","phaak":"pông","simple":"bang"},
+ {"syllable":"rhung","meaning":"風（饒平）","tone":"陰平","contour":"ˊ","value":"24","ipa":"fuŋ","zhuyin":"ㄈㄨㄥˊ","common":"fung","phaak":"fûng","simple":"fung"},
+ {"syllable":"fa","meaning":"花","tone":"陰平","contour":"ˊ","value":"24","ipa":"fa","zhuyin":"ㄈㄚˊ","common":"fa","phaak":"fâ","simple":"fa"},
+ {"syllable":"ng","meaning":"吳／五","tone":"陽平","contour":"ˇ","value":"11","ipa":"ŋ̍","zhuyin":"ㄫˇ","common":"ng","phaak":"ńg","simple":"ng"}
+]
